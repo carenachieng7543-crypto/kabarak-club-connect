@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Kabarak Club Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="page-header">
+  <div class="hero-top">
+    <a class="logo" href="index.html">By Caren</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="clubs.html">Available Clubs</a></li>
+        <li><a class="active" href="register.html">Register</a></li>
+      </ul>
+    </nav>
+    <a class="btn-outline" href="register.html">Join a club</a>
+  </div>
+  <h1>Student Registration</h1>
+</header>
+
+<main class="page">
+  <h2>Join a Club</h2>
+  <p>Complete the form below to register your interest in joining a club.</p>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal Details</legend>
+      <div class="field">
+        <label for="fullname">Full Name</label><br>
+        <input type="text" id="fullname" name="fullname">
+      </div>
+      <div class="field">
+        <label for="regno">Registration Number</label><br>
+        <input type="text" id="regno" name="regno">
+      </div>
+      <div class="field">
+        <label for="email">Email Address</label><br>
+        <input type="email" id="email" name="email">
+      </div>
+      <div class="field">
+        <label for="password">Password</label><br>
+        <input type="password" id="password" name="password">
+      </div>
+      <div class="field">
+        <label>Gender</label><br>
+        <label class="option"><input type="radio" name="gender" value="female"> Female</label>
+        <label class="option"><input type="radio" name="gender" value="male"> Male</label>
+        <label class="option"><input type="radio" name="gender" value="other"> Other</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Club Details</legend>
+      <div class="field">
+        <label for="course">Course</label><br>
+        <select id="course" name="course">
+          <option value="">-- Select your course --</option>
+          <option>Information Technology</option>
+          <option>Computer Science</option>
+          <option>Business Administration</option>
+          <option>Engineering</option>
+          <option>Education</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="club">Preferred Club</label><br>
+        <select id="club" name="club">
+          <option value="">-- Select a club --</option>
+          <option>ICT and Programming Club</option>
+          <option>Robotics and Innovation Club</option>
+          <option>Environmental Conservation Club</option>
+          <option>Business and Entrepreneurship Club</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Interests</label><br>
+        <label class="option"><input type="checkbox" name="interests" value="coding"> Coding</label>
+        <label class="option"><input type="checkbox" name="interests" value="robotics"> Robotics</label>
+        <label class="option"><input type="checkbox" name="interests" value="environment"> Environment</label>
+        <label class="option"><input type="checkbox" name="interests" value="business"> Business</label>
+      </div>
+      <div class="field">
+        <label for="info">Additional Information</label><br>
+        <textarea id="info" name="info" rows="5"></textarea>
+      </div>
+    </fieldset>
+
+    <input class="btn" type="submit" value="Submit">
+    <input class="btn btn-reset" type="reset" value="Clear Form">
+  </form>
+</main>
+
+<footer>
+  <p><strong>Kabarak Club Connect</strong></p>
+  <p>Email: clubs@institution.ac.ke | Phone: +254 700 000 000</p>
+  <p>Student Affairs Office, Main Campus</p>
+</footer>
+
+</body>
+</html>

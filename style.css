@@ -1,0 +1,224 @@
+/* ================= COLOURS =================
+   Raspberry  #CE0A6E   Mellow white  #FEFEFF
+   Turquoise  #63FBC8   Charcoal      #2B2B2B
+============================================= */
+
+/* ---------- Whole page ---------- */
+body {
+  background-color: #FEFEFF;
+  color: #2B2B2B;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0;
+}
+h1, h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: bold;
+}
+a { color: #CE0A6E; }
+
+/* ---------- ID selector: the hero section ---------- */
+#hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 640px;
+  margin: 15px;
+  padding: 25px 35px 60px 35px;
+  background-color: #CE0A6E;
+  /* grid lines */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.14) 1px, transparent 1px);
+  background-size: 64px 64px;
+  border-radius: 40px;
+}
+
+/* ---------- Top bar: logo, nav, button ---------- */
+.hero-top {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo {
+  background-color: #FEFEFF;
+  color: #CE0A6E;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 20px;
+  border: 3px solid #63FBC8;
+  border-radius: 30px;
+}
+nav ul { list-style-type: none; margin: 0; padding: 0; }
+nav li { display: inline-block; }
+nav a {
+  display: block;
+  color: #FEFEFF;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 6px 16px;
+  margin: 4px;
+  border: 1px solid #FEFEFF;
+  border-radius: 30px;           /* pill shape */
+}
+nav a:hover, nav a.active {
+  background-color: #63FBC8;
+  border-color: #63FBC8;
+  color: #2B2B2B;
+}
+.btn-outline {
+  color: #FEFEFF;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 28px;
+  border: 2px solid #FEFEFF;
+  border-radius: 30px;
+}
+.btn-outline:hover { background-color: #FEFEFF; color: #CE0A6E; }
+
+/* ---------- Big headline ---------- */
+#hero h1 {
+  position: relative;
+  z-index: 1;
+  margin: 50px 0 0 0;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 10vw;               /* scales with the screen width */
+  line-height: 0.92;
+  letter-spacing: -2px;
+  color: #FEFEFF;
+}
+.hash {
+  position: absolute;
+  left: 12%;
+  top: -30px;
+  font-size: 0.7em;
+  color: #63FBC8;
+  transform: rotate(-8deg);
+}
+
+/* ---------- Floating glass cards ---------- */
+.glass {
+  position: absolute;
+  z-index: 2;
+  width: 190px;
+  padding: 20px 15px;
+  text-align: center;
+  color: #FEFEFF;
+  background-color: rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: 30px;
+}
+.glass strong { display: block; font-size: 15px; line-height: 1.3; }
+.glass small  { font-size: 13px; }
+.glass1 { top: 38%; right: 22%; transform: rotate(8deg); }
+.glass2 { bottom: 8%; left: 27%; transform: rotate(-7deg); }
+.avatar {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 10px auto;
+  font-size: 30px;
+  line-height: 58px;
+  background-color: #63FBC8;
+  border: 3px solid #FEFEFF;
+  border-radius: 50%;
+}
+
+/* ---------- Round badge ---------- */
+.badge {
+  position: absolute;
+  z-index: 3;
+  right: 5%;
+  bottom: 6%;
+  width: 120px;
+  height: 120px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  font-size: 15px;
+  line-height: 1.2;
+  text-decoration: none;
+  color: #2B2B2B;
+  background-color: #63FBC8;
+  border: 3px dashed #CE0A6E;
+  border-radius: 50%;
+}
+
+/* ---------- Content below the hero ---------- */
+.page {
+  width: 85%;
+  max-width: 1000px;
+  margin: 35px auto;
+}
+.page h2 {
+  color: #CE0A6E;
+  font-size: 30px;
+  padding-bottom: 6px;
+  border-bottom: 4px solid #63FBC8;
+}
+.page p { text-align: justify; }
+.center { text-align: center; }
+.photo {
+  width: 300px;
+  height: 200px;
+  margin: 10px 60px;
+  padding: 4px;
+  border: 3px solid #CE0A6E;
+  border-radius: 20px;
+}
+.box {
+  padding: 15px 25px;
+  margin: 15px 0;
+  background-color: #E9FEF7;
+  border: 2px solid #63FBC8;
+  border-radius: 20px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  margin: 15px;
+  padding: 20px;
+  text-align: center;
+  color: #FEFEFF;
+  background-color: #CE0A6E;
+  border-radius: 30px;
+}
+footer p { margin: 4px 0; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 800px) {
+  #hero h1 { font-size: 15vw; }
+  .glass, .badge { position: static; display: inline-block; margin: 15px 8px; }
+  .badge { display: flex; margin: 15px auto; }
+}
+/* ---------- Header for the inner pages ---------- */
+.page-header {
+  margin: 15px;
+  padding: 25px 35px 40px 35px;
+  background-color: #CE0A6E;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.14) 1px, transparent 1px);
+  background-size: 64px 64px;
+  border-radius: 40px;
+}
+.page-header h1 {
+  margin: 40px 0 10px 0;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 48px;
+  color: #FEFEFF;
+}
+/* ---------- Bigger photo for the About page ---------- */
+.photo-wide {
+  width: 600px;
+  height: 330px;
+}

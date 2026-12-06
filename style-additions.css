@@ -1,0 +1,55 @@
+/* ---------- Table (clubs.html) ---------- */
+table {
+  width: 100%;
+  margin: 20px 0;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+  border: 2px solid #CE0A6E;
+}
+th {
+  background-color: #CE0A6E;
+  color: #FEFEFF;
+}
+tr:nth-child(even) { background-color: #E9FEF7; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  margin: 8px 8px 0 0;
+  padding: 10px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  color: #FEFEFF;
+  background-color: #CE0A6E;
+  border: 2px solid #CE0A6E;
+  border-radius: 30px;
+}
+.btn:hover { background-color: #63FBC8; border-color: #63FBC8; color: #2B2B2B; }
+.btn-reset { background-color: #FEFEFF; color: #CE0A6E; }
+
+/* ---------- Form (register.html) ---------- */
+fieldset {
+  margin: 20px 0;
+  padding: 15px 25px;
+  border: 2px solid #CE0A6E;
+  border-radius: 20px;
+}
+legend { padding: 0 10px; font-weight: bold; color: #CE0A6E; }
+label  { font-weight: bold; }
+.field { margin-bottom: 15px; }
+.option { margin-right: 15px; font-weight: normal; }
+input[type="text"], input[type="email"], input[type="password"], select, textarea {
+  width: 90%;
+  margin-top: 5px;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 16px;
+  border: 2px solid #63FBC8;
+  border-radius: 12px;
+}
